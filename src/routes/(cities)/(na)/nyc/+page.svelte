@@ -8,7 +8,7 @@
 
 <div class="info-blue">
   <p>
-    Tuesdays at 6:45 pm at <a href="https://maps.app.goo.gl/6LvboBd7T6w2DDuLA">d.b.a. bar</a> in the LES (until October)
+    Tuesdays at 6:45 pm at <a href="https://maps.app.goo.gl/6LvboBd7T6w2DDuLA">d.b.a. bar</a> in the LES (May to October)
     Look for a rubber duck.
   </p>
 </div>
