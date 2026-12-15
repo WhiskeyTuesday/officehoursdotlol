@@ -10,7 +10,7 @@
 
 <div class="info-green">
   <p>
-    At Stoup Brewing in Capitol Hill.
+    At The Last Drop Bottle Shop in Capitol Hill (517 E Pike St).
   </p>
 </div>
 
