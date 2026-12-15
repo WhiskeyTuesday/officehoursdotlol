@@ -10,9 +10,8 @@
 
 <p>
   contact
-  <a href="https://twitter.com/_deepfates">@_deepfates</a> or
-  <a href="https://twitter.com/deepfates">@deepfates</a>
-  (whichever isn't banned at any given moment) for more info
+  <a href="https://x.com/sir_lemmings">@sir_lemmings</a>
+  for more information
 </p>
 
 <div class="info-blue">
